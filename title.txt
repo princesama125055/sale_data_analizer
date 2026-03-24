@@ -1,0 +1,28 @@
+Resume title options
+
+Ye 3 achhe options hain:
+
+1. Sales Data Analysis using Python
+2. Sales Data Analyzer | Python, Pandas, Matplotlib
+3. Retail Sales Data Analysis Project
+
+Meri advice:
+Sales Data Analysis using Python use kar.
+
+Resume short description
+
+Option 1
+Built a sales data analysis project using Python, Pandas, NumPy, and Matplotlib to clean data, analyze sales trends, and generate business insights from CSV data.
+
+Option 2
+Analyzed sales data using Python and Pandas by performing data cleaning, date handling, grouped analysis, and visualizing category-wise, region-wise, and monthly sales trends.
+
+Option 3
+Developed a beginner-friendly sales analysis notebook to process CSV data, create useful features, visualize trends, and extract simple business insights.
+
+Resume me best version
+
+Ye direct use kar:
+
+Title: Sales Data Analysis using Python
+Description: Built a sales data analysis project using Python, Pandas, NumPy, and Matplotlib to clean CSV data, analyze category-wise and region-wise sales trends, and generate business insights through visualizations.
